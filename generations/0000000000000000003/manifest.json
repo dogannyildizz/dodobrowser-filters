@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "generation": 3,
+  "keyId": "dodo-filter-d227e17a93784c6b8984407254fa0351",
+  "setId": "dodo-easylist-202612311124-easyprivacy-202612311139-v3",
+  "issuedAt": "2026-12-31T11:44:29Z",
+  "expiresAt": "2027-01-30T11:46:29Z",
+  "engineVersion": "0.13.5",
+  "supportProfile": "dodo-abp-v1",
+  "payloadSha256": "9FED10378EB3A5B9041C72E022F15A288A985435D15A249E96EB742DC76418CC",
+  "envelopeSha256": "99D8F4491A068F16C4E4C74D61EBA3CC15DB39DDC3DF9C6259EF016AD8A7F461",
+  "publicFingerprint": "5737E25F57378FDD399FEA269EE081C074FB400BC8B7AA68202467CAB1DD0269",
+  "filterLicence": "CC-BY-SA-3.0",
+  "files": [
+    {
+      "path": "catalog.json",
+      "bytes": 2312,
+      "sha256": "99D8F4491A068F16C4E4C74D61EBA3CC15DB39DDC3DF9C6259EF016AD8A7F461",
+      "gitBlobSha": "1585ef0ca28359052789498c09939cf072144fd0",
+      "mode": "100644"
+    },
+    {
+      "path": "payload.json",
+      "bytes": 1597,
+      "sha256": "9FED10378EB3A5B9041C72E022F15A288A985435D15A249E96EB742DC76418CC",
+      "gitBlobSha": "c8d9d6cc01f97477f7008d282cb5b9ca242c80c3",
+      "mode": "100644"
+    },
+    {
+      "path": "public-key.der",
+      "bytes": 91,
+      "sha256": "5737E25F57378FDD399FEA269EE081C074FB400BC8B7AA68202467CAB1DD0269",
+      "gitBlobSha": "8042d4ebb281c65fbfd8abcd3bc8375c680158bd",
+      "mode": "100644"
+    },
+    {
+      "path": "policy.tsv",
+      "bytes": 384,
+      "sha256": "44E4A1D60215229FEF366538240C412FC8C6BAE76FC5C3DDD874B70AEA4E7DA0",
+      "gitBlobSha": "2cb9958f08e7c33e65011cec0c184276d3a10baf",
+      "mode": "100644"
+    },
+    {
+      "path": "easylist.original.txt",
+      "bytes": 2284990,
+      "sha256": "DFAEDE7F1DDA0A9A075D6FF0D9D4A3CF59830F187C5FD46A90EE53DC769244A3",
+      "gitBlobSha": "c7631818f04cf4d0f104cc96896125c651e3ec26",
+      "mode": "100644"
+    },
+    {
+      "path": "easylist.derived.txt",
+      "bytes": 2206529,
+      "sha256": "35887F5B3C111BDB0CD68E1DDE07F42C7F17CFEBF8385D1FB3047BB79F143B19",
+      "gitBlobSha": "0f1afe5a019fc06f0ea989710813144b33db6136",
+      "mode": "100644"
+    },
+    {
+      "path": "easylist.report.json",
+      "bytes": 1684,
+      "sha256": "7F6233BCEBA673BD434DC7DB658426C186EED822CEFE641E26C5A19B99C3956C",
+      "gitBlobSha": "9387716d5312d7bc38436e6ed9766804568d6360",
+      "mode": "100644"
+    },
+    {
+      "path": "easyprivacy.original.txt",
+      "bytes": 1537524,
+      "sha256": "CED0F2A5E93DA002DEB5D4C5D10B1C60B0EE7A1F96ACCD9C1657DE316096128D",
+      "gitBlobSha": "3bb8dcf624004e60e857b787c0117d86132d002d",
+      "mode": "100644"
+    },
+    {
+      "path": "easyprivacy.derived.txt",
+      "bytes": 1524624,
+      "sha256": "82A455D184F659B7A03F998DDD7B610E6476E2550260D182DEED1DC8BCAFCF51",
+      "gitBlobSha": "99b103a6a9fd8fdb4eb4903763d0918c314eb06d",
+      "mode": "100644"
+    },
+    {
+      "path": "easyprivacy.report.json",
+      "bytes": 1684,
+      "sha256": "7F6233BCEBA673BD434DC7DB658426C186EED822CEFE641E26C5A19B99C3956C",
+      "gitBlobSha": "9387716d5312d7bc38436e6ed9766804568d6360",
+      "mode": "100644"
+    },
+    {
+      "path": "CC-BY-SA-3.0.txt",
+      "bytes": 22240,
+      "sha256": "3F941B3B89CF7B8370CEB83CC76D2120D471B58735D8CA60238A751A48D7F72F",
+      "gitBlobSha": "604209a804632b6e5274005a22293976d07c3099",
+      "mode": "100644"
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 1224,
+      "sha256": "6A322770655765827F31682F588A6FD6A691848625AB95DEC4D5FF9DC2948E46",
+      "gitBlobSha": "eb2d7a6141a6a6866349970a6a2275c637ad0e2e",
+      "mode": "100644"
+    }
+  ]
+}
